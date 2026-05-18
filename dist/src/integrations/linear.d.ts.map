@@ -1,0 +1,1 @@
+{"version":3,"file":"linear.d.ts","sourceRoot":"","sources":["../../../src/integrations/linear.ts"],"names":[],"mappings":"AAAA,OAAO,KAAK,EAAE,WAAW,EAAE,QAAQ,EAAE,UAAU,EAAE,MAAM,YAAY,CAAA;AAEnE,qBAAa,cAAe,YAAW,WAAW;IAChD,IAAI,SAAW;IAET,YAAY,IAAI,OAAO,CAAC,MAAM,CAAC;IAI/B,SAAS,CAAC,MAAM,EAAE,QAAQ,EAAE,GAAG,OAAO,CAAC,UAAU,EAAE,CAAC;CAG3D"}

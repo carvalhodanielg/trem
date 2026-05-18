@@ -1,0 +1,1 @@
+{"version":3,"file":"review.d.ts","sourceRoot":"","sources":["../../../src/commands/review.ts"],"names":[],"mappings":"AAQA,MAAM,WAAW,aAAa;IAC5B,IAAI,CAAC,EAAE,MAAM,CAAA;CACd;AAED,MAAM,WAAW,aAAa;IAC5B,UAAU,IAAI,OAAO,CAAC,SAAS,GAAG,SAAS,CAAC,CAAA;CAC7C;AAqED,wBAAsB,aAAa,CACjC,IAAI,EAAE,aAAa,EACnB,UAAU,SAAgB,EAC1B,OAAO,CAAC,EAAE,aAAa,GACtB,OAAO,CAAC,IAAI,CAAC,CAgIf"}

@@ -1,0 +1,1 @@
+{"version":3,"file":"clickup.js","sourceRoot":"","sources":["../../../src/integrations/clickup.ts"],"names":[],"mappings":"AAEA,MAAM,OAAO,eAAe;IAC1B,IAAI,GAAG,SAAS,CAAA;IAEhB,KAAK,CAAC,YAAY;QAChB,MAAM,IAAI,KAAK,CAAC,gDAAgD,CAAC,CAAA;IACnE,CAAC;IAED,KAAK,CAAC,SAAS,CAAC,MAAkB;QAChC,MAAM,IAAI,KAAK,CAAC,gDAAgD,CAAC,CAAA;IACnE,CAAC;CACF"}

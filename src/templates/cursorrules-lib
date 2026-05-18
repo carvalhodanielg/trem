@@ -1,0 +1,20 @@
+Always read .trem/context.md before starting any work.
+Never write code without an approved spec in .trem/specs/.
+Run trem spec before starting any feature.
+Run trem status to see the current workflow phase.
+
+Read .trem/skills/spec.md when working on spec generation.
+Read .trem/skills/arch.md when working on architecture design.
+Read .trem/skills/tdd.md when working on TDD generation.
+Read .trem/skills/review.md when working on code review.
+Read .trem/skills/security.md when working on security review.
+Read .trem/skills/tasks.md when working on task decomposition.
+Read .trem/skills/public-api.md when working on public API review.
+Read .trem/skills/versioning.md when working on versioning review.
+
+Follow semver strictly. No side effects in module-level code. All public types must be exported.
+Removing or renaming a public export requires a deprecation cycle — never break without a major bump.
+Measure bundle size impact before adding any dependency.
+
+Run trem review before submitting any pull request.
+Validate all user input. Never hardcode secrets. Check auth on every protected operation.

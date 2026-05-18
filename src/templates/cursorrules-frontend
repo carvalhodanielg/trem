@@ -1,0 +1,20 @@
+Always read .trem/context.md before starting any work.
+Never write code without an approved spec in .trem/specs/.
+Run trem spec before starting any feature.
+Run trem status to see the current workflow phase.
+
+Read .trem/skills/spec.md when working on spec generation.
+Read .trem/skills/arch.md when working on architecture design.
+Read .trem/skills/tdd.md when working on TDD generation.
+Read .trem/skills/review.md when working on code review.
+Read .trem/skills/security.md when working on security review.
+Read .trem/skills/tasks.md when working on task decomposition.
+Read .trem/skills/ui-patterns.md when working on UI pattern review.
+Read .trem/skills/accessibility.md when working on accessibility review.
+
+No business logic inside components. No direct API calls from UI code.
+Every interactive element must be keyboard-accessible.
+Use the project's styling convention — no inline styles.
+
+Run trem review before submitting any pull request.
+Validate all user input. Never hardcode secrets. Check auth on every protected operation.

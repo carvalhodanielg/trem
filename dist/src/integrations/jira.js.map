@@ -1,0 +1,1 @@
+{"version":3,"file":"jira.js","sourceRoot":"","sources":["../../../src/integrations/jira.ts"],"names":[],"mappings":"AAEA,MAAM,OAAO,YAAY;IACvB,IAAI,GAAG,MAAM,CAAA;IAEb,KAAK,CAAC,YAAY;QAChB,MAAM,IAAI,KAAK,CAAC,6CAA6C,CAAC,CAAA;IAChE,CAAC;IAED,KAAK,CAAC,SAAS,CAAC,MAAkB;QAChC,MAAM,IAAI,KAAK,CAAC,6CAA6C,CAAC,CAAA;IAChE,CAAC;CACF"}
